@@ -1,0 +1,12 @@
+.c1 {
+    color: tomato;
+}
+*{
+    padding:50px 40px 50px 40px;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+
+}
